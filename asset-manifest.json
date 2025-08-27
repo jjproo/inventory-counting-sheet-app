@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/inventory-counting-sheet-app/static/css/main.f855e6bc.css",
+    "main.js": "/inventory-counting-sheet-app/static/js/main.5236829c.js",
+    "static/js/453.b6949db4.chunk.js": "/inventory-counting-sheet-app/static/js/453.b6949db4.chunk.js",
+    "static/media/logo.svg": "/inventory-counting-sheet-app/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/inventory-counting-sheet-app/index.html",
+    "main.f855e6bc.css.map": "/inventory-counting-sheet-app/static/css/main.f855e6bc.css.map",
+    "main.5236829c.js.map": "/inventory-counting-sheet-app/static/js/main.5236829c.js.map",
+    "453.b6949db4.chunk.js.map": "/inventory-counting-sheet-app/static/js/453.b6949db4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.5236829c.js"
+  ]
+}
